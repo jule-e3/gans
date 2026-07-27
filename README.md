@@ -1,4 +1,4 @@
-# Gans E-Scooter Data Pipeline 🚲
+# Gans E-Scooter Data Pipeline
 
 ## Project Overview
 
