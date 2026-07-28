@@ -63,7 +63,7 @@ The extracted data was cleaned and transformed using Python and pandas.
 Main transformation steps included:
 
 - Selecting relevant columns
-- Cleaning and restructuring nested API responses
+- Cleaning and restructuring API responses
 - Creating relationships between datasets
 - Adding timestamps for collected data
 - Removing duplicate entries
@@ -143,14 +143,6 @@ The database was structured using relational tables:
 Some APIs had request limits and restrictions on query time ranges.  
 To overcome this, API calls were optimized by splitting requests into smaller time intervals and adding delays between requests.
 
-## Working with nested API responses
-
-Flight data was returned as deeply nested JSON objects.  
-The data was parsed and transformed into structured tables suitable for SQL storage.
-
-## Designing a relational database
-
-The original datasets contained overlapping information. A relational database structure was created to avoid unnecessary duplication and establish clear relationships between entities.
 
 ---
 
@@ -171,10 +163,9 @@ Through this project, I gained practical experience with:
 
 Possible extensions of this project include:
 
-- Adding more cities and historical weather data
+- Adding more cities
 - Integrating scooter demand data
 - Building dashboards for operational decision-making
-- Adding automated pipeline scheduling
 - Performing demand prediction models
 
 ---
